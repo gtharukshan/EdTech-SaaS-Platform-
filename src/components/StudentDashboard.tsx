@@ -757,7 +757,7 @@ export const StudentDashboard: React.FC<StudentDashboardProps> = ({
     time: string;
     attachment?: { type: 'photo' | 'pdf' | 'voice' | 'exam'; name: string; size?: string };
     read?: boolean;
-  }>([
+  }[]>([
     { 
       sender: 'teacher', 
       text: 'Hello Candidate! How can I assist you with your subject revision today? Feel free to attach photos of your doubts or PDF homework assignments.', 
